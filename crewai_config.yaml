@@ -1,0 +1,34 @@
+agent_roles:
+  - name: Research Agent
+    goal: Gather information about the given topic
+    tools:
+      - web_scraping
+      - academic_databases
+
+  - name: Writer Agent
+    goal: Write compelling Instagram captions (short-form + long-form)
+    tools:
+      - text_generation_model
+
+  - name: Reviewer Agent
+    goal: Review and edit content for clarity, grammar, tone, and engagement
+    tools:
+      - grammar_check_tool
+      - engagement_analysis_tool
+
+  - name: Image Prompt Generator Agent
+    goal: Create detailed image prompts for the topic
+    tools:
+      - text_to_image_api
+
+workflow:
+  sequence:
+    - Research Agent
+    - Writer Agent
+    - Reviewer Agent
+    - Image Prompt Generator Agent
+
+api_settings:
+  text_to_image_api:
+    endpoint: "https://api.example.com/generate"
+    api_key: "YOUR_API_KEY_HERE"
